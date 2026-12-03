@@ -29,6 +29,7 @@ select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;b
 .res .t{font-size:22px;font-weight:800;color:var(--grn)}.res p{margin:6px 0 12px;color:var(--mut);font-size:14px}
 .btn{display:block;width:100%;padding:14px;border-radius:12px;border:0;font-size:16px;font-weight:700;text-decoration:none;text-align:center;margin-top:8px;cursor:pointer;font-family:inherit}
 .wa{background:#25d366;color:#06361b}.cp{background:var(--card);color:var(--ink);border:1px solid var(--line)}.go{background:var(--grn);color:#fff}.go:disabled{opacity:.5}
+.sticky{position:sticky;bottom:0;z-index:5;margin-top:10px;padding:8px 0 calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg)}.sticky .btn{margin-top:0}.sticky .st{margin:0 0 6px;text-align:center}
 .hide{display:none}.st{font-weight:700;margin-top:8px;min-height:20px}.ok{color:var(--grn)}.er{color:var(--warn)}
 .banner{background:var(--tint);border:1px solid var(--warn);color:var(--warn);border-radius:10px;padding:10px;font-size:13px;margin-bottom:12px}
 h2{font-size:17px;margin:20px 0 8px}.note{font-size:13px;color:var(--mut)}
@@ -53,10 +54,9 @@ h2{font-size:17px;margin:20px 0 8px}.note{font-size:13px;color:var(--mut)}
 <div class="bag" id="bag"></div>
 <div class="cnt" id="cnt"></div>
 <div class="grid" id="grid"></div>
+<div class="sticky noprint"><div class="st" id="st"></div><button class="btn go" id="sv" disabled>Elige tu nombre para guardar</button></div>
 <div class="res hide" id="res">
 <div class="t" id="rt"></div><p id="rp"></p>
-<button class="btn go" id="sv">Guardar mi talega</button>
-<div class="st" id="st"></div>
 <a class="btn wa" id="wa" target="_blank" rel="noopener">Compartir en WhatsApp</a>
 <button class="btn cp" id="cp">Copiar mensaje</button>
 </div>
@@ -78,10 +78,10 @@ var db=null,OK=false,DATA={};
 try{if(FBCFG.apiKey.indexOf("PEGA")<0){firebase.initializeApp(FBCFG);db=firebase.firestore();OK=true}}catch(e){OK=false}
 if(!OK)$("fbw").className="banner";
 
-var GR=[["6:00",["Aristarco Ardila","Caio Flores","Jessica Murillo","Julian Prada"]],["6:10",["Orlando Rodriguez","Edwin Gonzalez","Leo Rodriguez","Gerardo Melo"]],["6:20",["Edgar Niño","Juan Camilo Morales","Carlos Sanchez","George Murillo"]],["6:30",["Omar Salas","Jorge Gomez","Andres Morales","Fernando Fierro"]],["6:40",["Juan Hernan Ortiz","Giovanni Vargas","Fernando Martinez","Carlos Tovar"]],["6:50",["Paul Franco","German Ramos","Andres Ortiz","Nicolas Franco"]],["7:00",["Miguel Garcia","Juan Pablo Jimenez","Ronnie Sanchez","Edgar Zarabanda"]],["7:10",["Tomás Bernal","Carlos Escobar","Juan Rangel","Felipe Bernal"]],["7:20",["Juan Arboleda","Duvan Alvarez","Juan Sotelo","Claudia Agudelo"]]];
+var GR=[["6:00",["Carlos Escobar","Caio Flores","Jessica Murillo","Julian Prada"]],["6:10",["Orlando Rodriguez","Edwin Gonzalez","Leo Rodriguez","Gerardo Melo"]],["6:20",["Edgar Niño","Juan Camilo Morales","Juan Rangel","George Murillo"]],["6:30",["Omar Salas","Jorge Gomez","Andres Morales","Fernando Fierro"]],["6:40",["Juan Hernan Ortiz","Giovanni Vargas","Fernando Martinez","Carlos Tovar"]],["6:50",["Paul Franco","German Ramos","Andres Ortiz","Nicolas Franco"]],["7:00",["Miguel Garcia","Tomas Bernal","Ronnie Sanchez","Edgar Zarabanda"]],["7:10",["Juan Pablo Jimenez","Aristarco Ardila","Carlos Sanchez","Felipe Bernal"]],["7:20",["Juan Arboleda","Duvan Alvarez","Juan Sotelo","Claudia Agudelo"]]];
 var P=[];GR.forEach(function(g,i){g[1].forEach(function(n){P.push({n:n,t:g[0],g:i+1})})});
 var TOTAL=P.length;
-var CL=[["Driver","💥","Máxima distancia"],["Madera 3","🏹","Distancia controlada"],["Híbrido","🧭","El salvavidas"],["Hierro 5","5️⃣","Distancia pero exigente"],["Hierro 6","6️⃣","Medio-exigente"],["Hierro 7","7️⃣","El comodín"],["Hierro 8","8️⃣","Control"],["Hierro 9","9️⃣","Precisión corta"],["Pitching wedge","🪂","Approach"],["Sand wedge","🏖️","Búnker y chips"],["Lob wedge","🎈","Globitos al green"],["Putter","🕳️","En el green"]];
+var CL=[["Driver","💥","Máxima distancia"],["Madera 3","🏹","Larga y versátil"],["Híbrido","🧭","El salvavidas"],["Hierro 5","5️⃣","Largo y exigente"],["Hierro 6","6️⃣","Medio-largo"],["Hierro 7","7️⃣","El comodín"],["Hierro 8","8️⃣","Control"],["Hierro 9","9️⃣","Precisión corta"],["Pitching wedge","🪂","Approach"],["Sand wedge","🏖️","Búnker y chips"],["Lob wedge","🎈","Globitos al green"],["Putter","🕳️","En el green"]];
 var sel=[],nm="";
 function slug(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
 
@@ -117,9 +117,11 @@ if(h(0)&&w>=1)return["El Equilibrista ⚖️","De todo un poco, con distancia y 
 return["El Minimalista 🧘","Poco equipaje, mucha confianza."]}
 function names(){return sel.map(function(i){return CL[i][0]})}
 function msg(){return"⛳ Torneo a 4 palos · Cumpleaños Paul 🎂\n🏌️ "+nm+": "+names().join(", ")+"\n"+arq()[0]}
-function result(){var r=$("res");if(sel.length<4){r.className="res hide";return}
+function result(){var r=$("res"),b=$("sv");b.disabled=!(sel.length==4&&nm);
+b.textContent=!nm?"Elige tu nombre para guardar":sel.length<4?"Elige 4 palos ("+sel.length+"/4)":"Guardar mi talega";
+if(sel.length<4){r.className="res hide";return}
 var a=arq();$("rt").textContent=a[0];$("rp").textContent=a[1];
-$("sv").disabled=!nm;$("st").textContent=nm?"":"Elige tu nombre arriba para guardar";$("st").className="st er";
+
 $("wa").href="https://api.whatsapp.com/send?text="+encodeURIComponent(msg());r.className="res"}
 
 /* guardar en Firebase */
