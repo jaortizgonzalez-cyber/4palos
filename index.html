@@ -75,7 +75,14 @@ var COL="torneo4palos";
 var $=function(i){return document.getElementById(i)};
 function E(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var db=null,OK=false,DATA={};
-try{if(FBCFG.apiKey.indexOf("PEGA")<0){firebase.initializeApp(FBCFG);db=firebase.firestore();OK=true}}catch(e){OK=false}
+try{if(FBCFG.apiKey.indexOf("const firebaseConfig = {
+  apiKey: "AIzaSyChIw8YGycWgUWw5F2WrgXY69u42saz2PQ",
+  authDomain: "palos-d13e1.firebaseapp.com",
+  projectId: "palos-d13e1",
+  storageBucket: "palos-d13e1.firebasestorage.app",
+  messagingSenderId: "645364497026",
+  appId: "1:645364497026:web:f33e69e8810a474001d29b"
+};")<0){firebase.initializeApp(FBCFG);db=firebase.firestore();OK=true}}catch(e){OK=false}
 if(!OK)$("fbw").className="banner";
 
 var GR=[["6:00",["Carlos Escobar","Caio Flores","Jessica Murillo","Julian Prada"]],["6:10",["Orlando Rodriguez","Edwin Gonzalez","Leo Rodriguez","Gerardo Melo"]],["6:20",["Edgar Niño","Juan Camilo Morales","Juan Rangel","George Murillo"]],["6:30",["Omar Salas","Jorge Gomez","Andres Morales","Fernando Fierro"]],["6:40",["Juan Hernan Ortiz","Giovanni Vargas","Fernando Martinez","Carlos Tovar"]],["6:50",["Paul Franco","German Ramos","Andres Ortiz","Nicolas Franco"]],["7:00",["Miguel Garcia","Tomas Bernal","Ronnie Sanchez","Edgar Zarabanda"]],["7:10",["Juan Pablo Jimenez","Aristarco Ardila","Carlos Sanchez","Felipe Bernal"]],["7:20",["Juan Arboleda","Duvan Alvarez","Juan Sotelo","Claudia Agudelo"]]];
