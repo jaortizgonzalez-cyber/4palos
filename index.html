@@ -30,6 +30,14 @@ select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;b
 .btn{display:block;width:100%;padding:14px;border-radius:12px;border:0;font-size:16px;font-weight:700;text-decoration:none;text-align:center;margin-top:8px;cursor:pointer;font-family:inherit}
 .wa{background:#25d366;color:#06361b}.cp{background:var(--card);color:var(--ink);border:1px solid var(--line)}.go{background:var(--grn);color:#fff}.go:disabled{opacity:.5}
 .sticky{position:sticky;bottom:0;z-index:5;margin-top:10px;padding:8px 0 calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg)}.sticky .btn{margin-top:0}.sticky .st{margin:0 0 6px;text-align:center}
+.wr{position:fixed;inset:0;z-index:50;color:#fff;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top,0px)) 18px calc(18px + env(safe-area-inset-bottom,0px));user-select:none;transition:background .4s}
+.wp{display:flex;gap:4px}.wp i{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.3)}.wp i.on{background:#fff}
+.wx{position:absolute;right:14px;top:calc(26px + env(safe-area-inset-top,0px));background:rgba(255,255,255,.18);border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:16px;cursor:pointer}
+.wsl{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.wsl .k{font-size:13px;letter-spacing:2px;font-weight:700;opacity:.85;animation:up .5s}.wsl .e{font-size:84px;line-height:1;animation:pop .6s}
+.wsl .num{font-size:96px;font-weight:900;line-height:1;animation:up .6s}.wsl .tt{font-size:26px;font-weight:800;animation:up .7s;max-width:420px}.wsl .dd{font-size:16px;opacity:.9;animation:up .9s;max-width:420px}
+@keyframes up{0%{opacity:0;transform:translateY(24px)}100%{opacity:1;transform:none}}
+.wf{display:flex;justify-content:space-between;align-items:center;font-size:13px;opacity:.95}.wb{background:#fff;color:#17324d;border:0;border-radius:20px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
 .hide{display:none}.st{font-weight:700;margin-top:8px;min-height:20px}.ok{color:var(--grn)}.er{color:var(--warn)}
 .banner{background:var(--tint);border:1px solid var(--warn);color:var(--warn);border-radius:10px;padding:10px;font-size:13px;margin-bottom:12px}
 h2{font-size:17px;margin:20px 0 8px}.note{font-size:13px;color:var(--mut)}
@@ -38,16 +46,51 @@ h2{font-size:17px;margin:20px 0 8px}.note{font-size:13px;color:var(--mut)}
 .ins{background:var(--tint);border-radius:10px;padding:10px 12px;margin:6px 0;font-size:14px}
 .gp{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;overflow:hidden;break-inside:avoid}
 .gp h3{margin:0;padding:8px 12px;background:var(--grn);color:#fff;font-size:14px}.pl{padding:7px 12px;border-top:1px solid var(--line);font-size:13px}.pl b{font-size:14px}.pl .pe{color:var(--mut)}
-@media print{.tabs,.btn,.noprint{display:none!important}body{background:#fff;color:#000}}
+@media print{.wr,.tabs,.btn,.noprint{display:none!important}body{background:#fff;color:#000}}
+.cb{background:linear-gradient(135deg,#0f5132,#17324d);color:#fff;border-radius:16px;padding:14px;margin-bottom:12px}
+.cb h2{margin:0 0 2px;font-size:18px;color:#fff}.cb p{margin:0;font-size:13px;opacity:.9}
+.yl{display:inline-block;width:10px;height:10px;border-radius:50%;background:#f2c94c;margin-right:6px}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px;text-align:center}.kp div{background:rgba(255,255,255,.14);border-radius:10px;padding:6px 2px}.kp b{display:block;font-size:16px}.kp span{font-size:10px;opacity:.85}
+.rad{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:0 0 12px}.rad div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;font-size:12px;color:var(--mut)}.rad b{font-size:18px;display:block;color:var(--ink)}
+.strip{display:flex;gap:6px;overflow-x:auto;padding:8px 2px 10px;-webkit-overflow-scrolling:touch}
+.chip{flex:none;width:42px;height:50px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:800;font-size:16px;font-family:inherit;position:relative;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;padding:0}
+.chip small{font-size:9px;font-weight:600;color:var(--mut)}
+.chip.p3{border-bottom:4px solid #3b82c4}.chip.p4{border-bottom:4px solid var(--grn2)}.chip.p5{border-bottom:4px solid #e08a1e}
+.chip.on{background:var(--grn);color:#fff;border-color:var(--grn);transform:translateY(-2px);box-shadow:0 4px 10px rgba(0,0,0,.25)}.chip.on small{color:#fff}
+.chip i{position:absolute;top:-7px;right:-4px;font-style:normal;font-size:12px}
+.hc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;animation:hin .4s}
+@keyframes hin{0%{opacity:0;transform:translateX(18px)}100%{opacity:1;transform:none}}
+.hh{display:flex;align-items:center;gap:12px;padding:12px 14px}
+.hn{font-size:40px;font-weight:900;color:var(--grn);line-height:1;min-width:52px;text-align:center}
+.hh h3{margin:0;font-size:17px}.hh .ms{font-size:13px;color:var(--mut);margin-top:2px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}.pill{background:var(--tint);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}.pill.hot{background:var(--warn);color:#fff}
+.hsvg{display:block;width:100%;height:auto;background:#1d5a3a}
+.lg{display:flex;flex-wrap:wrap;gap:6px 12px;padding:8px 14px;font-size:11px;color:var(--mut)}
+.pn{padding:2px 14px 14px}.pn h4{margin:12px 0 4px;font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--mut)}.pn ul{margin:0;padding-left:18px;font-size:14px}.pn li{margin:3px 0}
+.ojo{background:var(--tint);border-left:4px solid var(--warn);border-radius:8px;padding:8px 10px;font-size:14px;margin-top:10px}
+.cad{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));margin-top:6px}.cad div{background:var(--tint);border-radius:12px;padding:8px 6px;text-align:center;font-size:11px;color:var(--mut)}.cad b{display:block;font-size:13px;color:var(--ink)}.cad span{font-size:24px;display:block}
+.flags{display:flex;gap:8px;margin-top:6px}.flags div{flex:1;border-radius:12px;padding:8px 4px;text-align:center;font-size:12px;border:1px solid var(--line);background:var(--card)}.flags span{font-size:22px;display:block}
+.navb{display:flex;gap:8px;margin:10px 0 0}.navb .btn{margin-top:0}
+.rr{display:flex;align-items:center;gap:8px;padding:9px 12px;border-top:1px solid var(--line);font-size:13px;cursor:pointer}.rr b{width:24px;font-size:15px}.rr .ct{flex:1;min-width:0}.rr .ct span{color:var(--mut);display:block;font-size:12px}.rr .stars{color:#e0a100;white-space:nowrap}
+.rr.on{background:var(--tint)}
+.flow{stroke-dasharray:6 7;animation:fl 1s linear infinite}@keyframes fl{to{stroke-dashoffset:-13}}
+.wv{animation:wv 2.6s ease-in-out infinite alternate}@keyframes wv{from{opacity:.8}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.flow,.wv,.hc{animation:none}}
+@media print{#v3 .strip,#v3 .navb,#v3 .noprint{display:none!important}}
+.rc{background:var(--card);border:2px solid #e0a100;border-radius:16px;padding:12px 14px;margin:0 0 12px}
+.rc h2{margin:0 0 2px;font-size:17px}.rc .note{margin:0 0 8px}
+.rb{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.rb div{background:var(--tint);border-radius:12px;padding:8px 2px;text-align:center;font-size:11px;color:var(--mut)}.rb span{font-size:24px;display:block}.rb b{display:block;font-size:12px;color:var(--ink)}
+.rw{font-size:13px;margin:8px 0 0;color:var(--ink)}.rw li{margin:2px 0}
+.rs{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0 6px}.rs .st1{background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:5px 8px;font-size:12px;font-weight:700;display:flex;flex-direction:column;align-items:center;line-height:1.15}.rs .st1 small{font-weight:600;color:var(--mut);font-size:10px}.rs .ar{color:var(--mut);font-size:12px}
+.rg{border-top:1px dashed var(--line);margin-top:12px;padding-top:2px}
 </style>
 </head>
 <body>
 <div class="wrap">
 <h1>⛳ Torneo a 4 palos</h1>
 <p class="sub">Arma tu talega · Cumpleaños Paul Franco 🎂<br>Sábado 5 de diciembre · Serrezuela</p>
-<div class="tabs noprint"><button id="t1" class="on">Mi talega</button><button id="t2">Estadísticas</button></div>
+<div class="tabs noprint"><button id="t1" class="on">Mi talega</button><button id="t3">Campo ⛳</button><button id="t2">Estadísticas</button></div>
 <div class="banner hide" id="fbw">⚠️ Firebase sin configurar: pega tu configuración en el código (FBCFG). Mientras tanto las talegas no se guardan.</div>
-
 <section id="v1">
 <select id="nm"></select>
 <div class="info" id="inf"></div>
@@ -59,12 +102,14 @@ h2{font-size:17px;margin:20px 0 8px}.note{font-size:13px;color:var(--mut)}
 <div class="t" id="rt"></div><p id="rp"></p>
 <a class="btn wa" id="wa" target="_blank" rel="noopener">Compartir en WhatsApp</a>
 <button class="btn cp" id="cp">Copiar mensaje</button>
+<button class="btn go" id="tocampo">⛳ Ver mi plan en el campo</button>
 </div>
 </section>
-
-<section id="v2" class="hide"><div id="out"></div></section>
+<section id="v3" class="hide"><div id="chd"></div><div class="strip" id="strip"></div><div class="hc" id="hole"></div>
+<div class="navb noprint"><button class="btn cp" id="pv" type="button">◀</button><button class="btn go" id="nx" type="button">▶</button></div><div id="rut"></div></section>
+<section id="v2" class="hide"><button class="btn go noprint" id="wr">🔥 Ver la revelación del torneo</button><div class="note" id="wrm"></div><div id="out"></div></section>
+<div class="wr hide" id="wro"><div class="wp" id="wp"></div><button class="wx" id="wx">✕</button><div class="wsl" id="wsl"></div><div class="wf"><button class="wb" id="wsh">Compartir este dato</button><span>Toca para seguir →</span></div></div>
 </div>
-
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
@@ -77,14 +122,12 @@ function E(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)
 var db=null,OK=false,DATA={};
 try{if(FBCFG.apiKey.indexOf("PEGA")<0){firebase.initializeApp(FBCFG);db=firebase.firestore();OK=true}}catch(e){OK=false}
 if(!OK)$("fbw").className="banner";
-
-var GR=[["6:00",["Carlos Escobar","Caio Flores","Jessica Murillo","Julian Prada"]],["6:10",["Orlando Rodriguez","Edwin Gonzalez","Leo Rodriguez","Gerardo Melo"]],["6:20",["Edgar Niño","Juan Camilo Morales","Juan Rangel","George Murillo"]],["6:30",["Omar Salas","Jorge Gomez","Andres Morales","Fernando Fierro"]],["6:40",["Juan Hernan Ortiz","Giovanni Vargas","Fernando Martinez","Carlos Tovar"]],["6:50",["Paul Franco","German Ramos","Andres Ortiz","Nicolas Franco"]],["7:00",["Miguel Garcia","Tomas Bernal","Ronnie Sanchez","Edgar Zarabanda"]],["7:10",["Juan Pablo Jimenez","Aristarco Ardila","Carlos Sanchez","Felipe Bernal"]],["7:20",["Juan Arboleda","Duvan Alvarez","Juan Sotelo","Claudia Agudelo"]]];
+var GR=[["6:00",["Aristarco Ardila","Caio Flores","Jessica Murillo","Julian Prada"]],["6:10",["Orlando Rodriguez","Edwin Gonzalez","Leo Rodriguez","Gerardo Melo"]],["6:20",["Edgar Niño","Juan Camilo Morales","Carlos Sanchez","George Murillo"]],["6:30",["Omar Salas","Jorge Gomez","Andres Morales","Fernando Fierro"]],["6:40",["Juan Hernan Ortiz","Giovanni Vargas","Fernando Martinez","Carlos Tovar"]],["6:50",["Paul Franco","German Ramos","Andres Ortiz","Nicolas Franco"]],["7:00",["Miguel Garcia","Juan Pablo Jimenez","Ronnie Sanchez","Edgar Zarabanda"]],["7:10",["Tomas Bernal","Carlos Escobar","Juan Rangel","Felipe Bernal"]],["7:20",["Juan Arboleda","Duvan Alvarez","Juan Sotelo","Claudia Agudelo"]]];
 var P=[];GR.forEach(function(g,i){g[1].forEach(function(n){P.push({n:n,t:g[0],g:i+1})})});
 var TOTAL=P.length;
 var CL=[["Driver","💥","Máxima distancia"],["Madera 3","🏹","Larga y versátil"],["Híbrido","🧭","El salvavidas"],["Hierro 5","5️⃣","Largo y exigente"],["Hierro 6","6️⃣","Medio-largo"],["Hierro 7","7️⃣","El comodín"],["Hierro 8","8️⃣","Control"],["Hierro 9","9️⃣","Precisión corta"],["Pitching wedge","🪂","Approach"],["Sand wedge","🏖️","Búnker y chips"],["Lob wedge","🎈","Globitos al green"],["Putter","🕳️","En el green"]];
 var sel=[],nm="";
 function slug(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
-
 /* selector de jugador */
 var s=$("nm");s.appendChild(new Option("Elige tu nombre…",""));
 P.slice().sort(function(a,b){return a.n.localeCompare(b.n,"es")}).forEach(function(p){s.appendChild(new Option(p.n,p.n))});
@@ -92,7 +135,6 @@ s.onchange=function(){nm=s.value;var p=P.filter(function(x){return x.n==nm})[0];
 $("inf").textContent=p?"Sales a las "+p.t+" por el hoyo 10 · Grupo "+p.g:"";
 sel=[];if(DATA[nm])DATA[nm].palos.forEach(function(x){CL.forEach(function(c,k){if(c[0]==x)sel.push(k)})});
 sync();draw()};
-
 /* palos */
 var grid=$("grid"),bag=$("bag");
 CL.forEach(function(c,i){var b=document.createElement("button");b.className="club";b.type="button";
@@ -121,9 +163,7 @@ function result(){var r=$("res"),b=$("sv");b.disabled=!(sel.length==4&&nm);
 b.textContent=!nm?"Elige tu nombre para guardar":sel.length<4?"Elige 4 palos ("+sel.length+"/4)":"Guardar mi talega";
 if(sel.length<4){r.className="res hide";return}
 var a=arq();$("rt").textContent=a[0];$("rp").textContent=a[1];
-
 $("wa").href="https://api.whatsapp.com/send?text="+encodeURIComponent(msg());r.className="res"}
-
 /* guardar en Firebase */
 $("sv").onclick=function(){var st=$("st");
 if(!nm||sel.length!=4)return;
@@ -135,11 +175,9 @@ db.collection(COL).doc(slug(nm)).set({nombre:nm,palos:names(),titulo:arq()[0],ts
 $("wa").onclick=function(e){if(navigator.share){e.preventDefault();var u=$("wa").href;navigator.share({text:msg()}).catch(function(x){if(!x||x.name!=="AbortError")window.open(u,"_blank")})}};
 function copiar(t,b,lbl){try{navigator.clipboard.writeText(t).then(function(){b.textContent="¡Copiado! ✅";setTimeout(function(){b.textContent=lbl},2000)},function(){b.textContent="No se pudo copiar"})}catch(e){b.textContent="No se pudo copiar"}}
 $("cp").onclick=function(){copiar(msg(),$("cp"),"Copiar mensaje")};
-
 /* pestañas */
-function sw(n){$("v1").className=n==1?"":"hide";$("v2").className=n==2?"":"hide";$("t1").className=n==1?"on":"";$("t2").className=n==2?"on":""}
-$("t1").onclick=function(){sw(1)};$("t2").onclick=function(){sw(2)};
-
+function sw(n){["v1","v2","v3"].forEach(function(v,i){$(v).className=n==i+1?"":"hide"});["t1","t2","t3"].forEach(function(t,i){$(t).className=n==i+1?"on":""});if(n==3)campoRender()}
+$("t1").onclick=function(){sw(1)};$("t2").onclick=function(){sw(2)};$("t3").onclick=function(){sw(3)};
 /* estadísticas */
 function stats(){var o=$("out");o.textContent="";var ks=Object.keys(DATA),n=ks.length;
 o.appendChild(E("h2",null,"Progreso: "+n+" de "+TOTAL+" jugadores"));
@@ -163,16 +201,293 @@ var L=["🏆 Palo más popular: "+CL[top[1]][0]+", en "+pct(top[0]),"💥 Llevan
 (combos[cb]>1?"👯 Talega más repetida ("+combos[cb]+" jugadores): "+cb:"🦄 No hay dos talegas iguales")];
 L.forEach(function(t){o.appendChild(E("div","ins",t))});
 var cr=E("button","btn cp noprint","Copiar resumen para WhatsApp");
-cr.onclick=function(){copiar("⛳ Torneo a 4 palos · Cumpleaños Paul 🎂\nHan elegido "+n+" de "+TOTAL+" jugadores\n\nPalos más usados:\n"+ord.slice(0,5).map(function(x){return CL[x[1]][1]+" "+CL[x[1]][0]+": "+x[0]}).join("\n")+"\n\n"+L.join("\n")+(pend.length?"\n\nFaltan: "+pend.join(", "):""),cr,"Copiar resumen para WhatsApp")};
+cr.onclick=function(){copiar("⛳ Torneo a 4 palos · Cumpleaños Paul 🎂\nHan elegido "+n+" de "+TOTAL+" jugadores\nPalos más usados:\n"+ord.slice(0,5).map(function(x){return CL[x[1]][1]+" "+CL[x[1]][0]+": "+x[0]}).join("\n")+"\n"+L.join("\n")+(pend.length?"\nFaltan: "+pend.join(", "):""),cr,"Copiar resumen para WhatsApp")};
 o.appendChild(cr);
 o.appendChild(E("h2",null,"Planilla por grupo (salida por el hoyo 10)"));
 GR.forEach(function(g,gi){var c=E("div","gp");c.appendChild(E("h3",null,"Grupo "+(gi+1)+" · "+g[0]+" a. m."));
 g[1].forEach(function(p){var r=E("div","pl"),bb=E("b",null,"☐ "+p);r.appendChild(bb);
 r.appendChild(DATA[p]?E("div",null,DATA[p].palos.join(" · ")):E("div","pe","pendiente"));c.appendChild(r)});o.appendChild(c)});
 var pr=E("button","btn go noprint","Imprimir / guardar como PDF");pr.onclick=function(){window.print()};o.appendChild(pr)}
-
 if(OK){db.collection(COL).onSnapshot(function(q){DATA={};q.forEach(function(d){var x=d.data();if(x&&x.nombre&&x.palos)DATA[x.nombre]=x});stats()},
 function(e){$("out").textContent="No se pudo leer Firebase ("+(e.code||"error")+")."})}else stats();
+/* ===== revelación tipo Wrapped ===== */
+var WI=0,WS=[],BG=["linear-gradient(160deg,#0f5132,#17324d)","linear-gradient(160deg,#7a1f5c,#17324d)","linear-gradient(160deg,#b3541e,#6b1f3a)","linear-gradient(160deg,#1f4e8c,#0f5132)","linear-gradient(160deg,#5b2a86,#1f4e8c)"];
+function count(el,to){var t0=null;function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/900,1);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+function shareTxt(t){if(navigator.share){navigator.share({text:t}).catch(function(){})}else window.open("https://api.whatsapp.com/send?text="+encodeURIComponent(t),"_blank")}
+function closeW(){$("wro").className="wr hide"}
+function wshow(){var s=WS[WI],c=$("wsl");c.textContent="";$("wro").style.background=BG[WI%BG.length];
+var p=$("wp");p.textContent="";WS.forEach(function(_,i){p.appendChild(E("i",i<=WI?"on":""))});
+c.appendChild(E("div","k",s.k));c.appendChild(E("div","e",s.e));
+if(s.num!=null){var nn=E("div","num","0");c.appendChild(nn);count(nn,s.num)}
+c.appendChild(E("div","tt",s.t));if(s.d)c.appendChild(E("div","dd",s.d));
+$("wsh").onclick=function(ev){ev.stopPropagation();shareTxt("⛳ Torneo a 4 palos · "+s.k+"\n"+(s.num!=null?s.num+" · ":"")+s.t+(s.d?"\n"+s.d:""))}}
+$("wro").onclick=function(e){var r=this.getBoundingClientRect();if(e.clientX-r.left<r.width*.3){if(WI>0)WI--}else{if(WI<WS.length-1)WI++;else{closeW();return}}wshow()};
+$("wx").onclick=function(e){e.stopPropagation();closeW()};
+$("wr").onclick=function(){var ks=Object.keys(DATA),n=ks.length,m=$("wrm");
+if(n<3){m.textContent="Todavía faltan talegas para la revelación (mínimo 3).";return}m.textContent="";
+var cnt=CL.map(function(){return 0}),bags={};
+ks.forEach(function(k){bags[k]=DATA[k].palos.map(function(x){return CL.findIndex(function(c){return c[0]==x})}).filter(function(j){return j>-1});bags[k].forEach(function(j){cnt[j]++})});
+var ix=CL.map(function(_,j){return j}),top=ix.slice().sort(function(a,b){return cnt[b]-cnt[a]})[0],low=ix.slice().sort(function(a,b){return cnt[a]-cnt[b]})[0];
+var pc=function(v){return Math.round(v/n*100)+"%"};
+var S=[{k:"TORNEO A 4 PALOS",e:"🔥",t:"La revelación",d:n+" talegas analizadas"+(n<TOTAL?" de "+TOTAL+" jugadores":"")},
+{k:"EL PALO DEL TORNEO",e:CL[top][1],num:cnt[top],t:CL[top][0],d:"Lo lleva el "+pc(cnt[top])+" de los jugadores"},
+{k:"EL PALO HUÉRFANO",e:CL[low][1],num:cnt[low],t:CL[low][0],d:cnt[low]?"Casi nadie lo quiso en su talega":"Nadie lo quiso en su talega"}];
+campoSlides(S,ks);
+var drv=ks.filter(function(k){return DATA[k].palos.indexOf("Driver")>-1}).length;
+S.push({k:"EL DRIVER",e:"💥",num:drv,t:"van a pegarle con driver",d:(n-drv)+" se atreven sin él"});
+var np=ks.filter(function(k){return DATA[k].palos.indexOf("Putter")<0});
+S.push(np.length?{k:"LOS VALIENTES",e:"😱",num:np.length,t:"sin putter",d:"Van a embocar con otro palo: "+np.slice(0,8).join(", ")}:{k:"EL GREEN",e:"🕳️",t:"Todos llevan putter",d:"Nadie se atrevió a jugarse el green sin él"});
+var best=0,pr=[];for(var i=0;i<n;i++)for(var j=i+1;j<n;j++){var a=bags[ks[i]],b=bags[ks[j]],o=a.filter(function(x){return b.indexOf(x)>-1}).length;if(o>best){best=o;pr=[]}if(o==best)pr.push([ks[i],ks[j]])}
+S.push(best==4?{k:"GEMELOS DE TALEGA",e:"👯",num:pr.length,t:"talegas idénticas",d:pr.slice(0,4).map(function(x){return x[0]+" y "+x[1]}).join(" · ")}:best==3?{k:"CASI GEMELOS",e:"🧬",t:pr[0][0]+" y "+pr[0][1],d:"Comparten 3 de 4 palos"}:{k:"TALEGAS ÚNICAS",e:"🦄",t:"Ninguna se parece a otra",d:"Máximo "+best+" palos en común"});
+var sc=ks.map(function(k){return[k,bags[k].reduce(function(s,j){return s+cnt[j]},0)]}).sort(function(a,b){return a[1]-b[1]});
+var og=sc[0][0],cf=sc[sc.length-1][0],nmz=function(k){return bags[k].map(function(j){return CL[j][0]}).join(" · ")};
+S.push({k:"EL MÁS ORIGINAL",e:"🎨",t:og,d:"Talega más rara del torneo: "+nmz(og)});
+if(cf!=og)S.push({k:"EL MÁS CONFORMISTA",e:"🐑",t:cf,d:"Eligió lo que casi todos: "+nmz(cf)});
+var tr={};ks.forEach(function(k){var t=DATA[k].titulo;if(t)tr[t]=(tr[t]||0)+1});var tk=Object.keys(tr).sort(function(a,b){return tr[b]-tr[a]});
+if(tk.length)S.push({k:"LA TRIBU DOMINANTE",e:"🏌️",num:tr[tk[0]],t:tk[0],d:tk.slice(1,4).map(function(x){return x+" "+tr[x]}).join(" · ")});
+var bg=-1,bd=0;GR.forEach(function(g,q){var d=g[1].filter(function(p){return DATA[p]&&DATA[p].palos.indexOf("Driver")>-1}).length;if(d>bd){bd=d;bg=q}});
+if(bg>=0)S.push({k:"EL GRUPO MÁS EXPLOSIVO",e:"💣",num:bd,t:"drivers en el grupo de las "+GR[bg][0],d:GR[bg][1].join(", ")});
+S.push({k:"¡LISTO!",e:"🏆",t:"4 palos. 18 hoyos. Cero excusas.",d:"Nos vemos el sábado en Serrezuela"});
+WS=S;WI=0;$("wro").className="wr";wshow()};
+/* ===== CAMPO · Serrezuela · marcas amarillas (Sauco 58) ===== */
+var HL=[
+{n:1,p:4,y:332,v:13,t:"El arranque amable",tl:1,tr:1,fb:[["L",.5],["R",.5]],gb:"LR",s:"P",r:[[0,0],[.45,.55],[0,1]],fl:1,
+ plan:["Árboles a la izquierda y a la derecha: lo mejor es agarrar la calle por la derecha.","Más adelante hay búnkers de calle a ambos lados: no caigas ahí, es un golpe complejo.","El fairway se abre bastante amplio para lanzarte a un green amplio, con búnker a la izquierda y a la derecha."],
+ ojo:"Desde amarillas casi no juegan lago, agua ni out. Lo único que puede pasar es irte a los árboles."},
+{n:2,p:4,y:309,v:15,t:"Calentando motores",tl:1,tr:1,fb:[["L",.45],["R",.45],["R",.73]],gb:"L",s:"P",r:[[0,0],[.05,.6],[0,1]],
+ plan:["Árboles a ambos lados: lo ideal es tomar el fairway.","Búnkers de calle a izquierda y derecha, y otro más adelante a la derecha.","Green amplio con búnker a la izquierda."],
+ ojo:"No es un hoyo complejo: ventaja 15."},
+{n:3,p:3,y:140,v:5,t:"Directo al green",gb:"LR",r:[[0,0],[0,1]],
+ plan:["Desde amarillas es prácticamente lanzarse al green.","Búnker a la izquierda y búnker a la derecha."],
+ ojo:"Ventaja 5: no lo subestimes aunque sea corto."},
+{n:4,p:5,y:506,v:11,t:"El del out a la izquierda",tl:1,tr:1,ob:"L",s:"P",r:[[0,0],[.3,.4],[.15,.75],[0,1]],
+ plan:["Es un par 5 largo con out y árboles a la izquierda, y árboles a la derecha.","Si vences el out de la izquierda y llegas al fairway, de ahí en adelante es irte derecho por la calle."],
+ ojo:"Largo pero no complejo: el cuidado está en la salida."},
+{n:5,p:4,y:345,v:9,t:"Cruzando el lago",tl:1,tr:1,fb:[["R",.3]],wx:[[.52,.7,"F"]],gb:"LR",s:"C",r:[[0,0],[.1,.42],[0,1]],
+ plan:["Árboles a ambos lados, búnker de calle a la derecha y fairway bastante amplio.","Desde el tee pega antes del lago y luego pasa el lago para tratar de entrar al green.","Green amplio defendido por búnker a la izquierda y a la derecha."],
+ ojo:"No es complicado, pero el lago manda la estrategia: decide dónde vas a dejar la bola antes de pegar."},
+{n:6,p:4,y:397,v:1,t:"El más difícil del campo",tl:1,tr:1,fb:[["R",.45]],gb:"LR",s:"P",r:[[0,0],[-.2,.6],[0,1]],
+ plan:["Ventaja 1: uno de los hoyos más difíciles del campo.","Desde amarillas casi se elimina el agua que sí hay desde otros tees.","Árboles a ambos lados, fairway amplio y búnker de calle a la derecha.","Green defendido por un búnker amplio a la izquierda y búnkers a la derecha."],
+ ojo:"Es un hoyo de cuidado: asegura la calle y respeta los búnkers del green."},
+{n:7,p:5,y:424,v:17,t:"Par 5 de decisiones",tr:1,wl:[0,.96],wx:[[.3,.4,"F"],[.67,.75,"F"]],gb:"FR",sl:"⬇ en bajada",s:"C",r:[[0,0],[0,.24],[0,.58],[0,1]],
+ plan:["Hay que pegar antes de un agua. Los pegadores largos desde amarillas podrán volarla y, si quedan en el fairway, atacar el green de 2.","Los conservadores dejamos la bola antes del agua y pegamos un segundo antes de otra agua que hay adelante.","Agua a la izquierda del fairway en todo el hoyo y árboles a la derecha.","Green con búnker a la entrada y otro más a la derecha, también a la entrada."],
+ ojo:"Si te pasas del green es peligrosísimo: está en bajada, hay árboles abajo y es muy complejo volver la bola al green."},
+{n:8,p:3,y:147,v:7,t:"La laguna a la izquierda",tr:1,wl:[.1,.98],gb:"FLR",r:[[0,0],[.12,1]],
+ plan:["Par 3 con árboles por la derecha.","Búnker a la entrada del green, a la izquierda y a la derecha.","Si pegas largo por la izquierda te vas a unos papiros o a una laguna, y más largo aún a un lago grande que defiende el green."],
+ ojo:"Hay harta agua: el lado seguro es el centro-derecha."},
+{n:9,p:4,y:390,v:3,t:"Largo y con agua a la izquierda",tl:1,tr:1,wl:[.05,.95],s:"P",r:[[0,0],[.2,.55],[0,1]],
+ plan:["Árboles, agua a la izquierda y árboles a la derecha.","Fairway relativamente amplio, pero largo para llegar al green.","Algunos jugadores entrarán de 2 y otros de 3. Green amplio."],
+ ojo:"Ventaja 3: es el tercer hoyo más difícil. No caigas en los árboles."},
+{n:10,p:4,y:368,v:4,t:"Out izquierda, agua derecha",tl:1,tr:1,ob:"L",wr:[0,.5],fb:[["L",.52],["R",.52]],gb:"LR",s:"C",r:[[0,0],[0,.6],[0,1]],
+ plan:["Árboles a ambos lados, out a la izquierda y agua a la derecha desde la salida.","Búnker de calle a la izquierda y a la derecha.","Green amplio defendido por búnker a la izquierda y a la derecha."],
+ ojo:"Desde amarillas no debería ser complejo. ¡Este es el hoyo de salida del torneo!"},
+{n:11,p:3,y:163,v:10,t:"Vuela el agua",wx:[[.14,.6,"F"]],wl:[.62,.98],gb:"LR",r:[[0,0],[0,1]],
+ plan:["Hay que volar un agua. Desde amarillas se acorta muchísimo y claramente es un hierro corto.","Green amplio defendido por búnker a la izquierda, búnker a la derecha y el lago.","Más adelante hay otro lago, pasando un puente."],
+ ojo:"Si la enganchas a la izquierda, cae en esa otra agua."},
+{n:12,p:5,y:479,v:12,t:"Par 5 de cuidado",tl:1,ob:"LG",wx:[[.4,.5,"F"]],wr:[.58,.76],gb:"LR",s:"C",r:[[0,0],[-.1,.34],[-.2,.7],[0,1]],
+ plan:["Uno de los pares 5 difíciles del campo. Desde amarillas se acorta, pero hay que pegar antes de un agua.","Lo ideal es quedar antes del agua y pegar un buen segundo golpe que caiga en el fairway.","Hay out y árboles a la izquierda, y otra agua a la derecha después de pasar el agua principal.","El tercer golpe va al green, con búnker a la izquierda y a la derecha."],
+ ojo:"Hay out arriba del green: no te pases."},
+{n:13,p:4,y:310,v:6,t:"Agua a ambos lados",wl:[.05,.95],wr:[.05,.95],ob:"l",fb:[["R",.46]],gb:"LR",sl:"↘ cae a la derecha",s:"C",r:[[0,0],[-.05,.62],[0,1]],
+ plan:["No es un hoyo difícil: desde amarillas se acorta muchísimo.","Trata de caer al fairway, que es amplio, con agua a la izquierda y a la derecha.","Búnker de calle a la derecha.","Green protegido con out por la izquierda y un búnker a la izquierda, además de un búnker a la derecha."],
+ ojo:"Hay pendiente: si te vas muy a la derecha la bola rueda y se aleja del green."},
+{n:14,p:4,y:236,v:18,t:"Agua izquierda, loma atrás",tr:1,wl:[.05,.95],fb:[["C",.33],["L",.33]],gb:"F",gw:"B",sl:"⛰ loma",s:"P",r:[[0,0],[.22,.6],[0,1]],
+ plan:["No es complejo: par 4 con árboles a la derecha del fairway y agua a la izquierda.","Búnkers de calle de frente al fairway y búnkers antes del green protegiendo la entrada."],
+ ojo:"Si te pasas del green hay agua adelante o una loma: es difícil volver al green."},
+{n:15,p:5,y:459,v:16,t:"Par 5 para atacar",tr:1,wx:[[.07,.17,"L"]],gb:"LR",s:"P",r:[[0,0],[.5,.3],[.1,.68],[0,1]],
+ plan:["Desde amarillas se acorta muchísimo y se quita agua.","Hay agua de frente al tee: sal por la derecha de esa agua, donde hay árboles.","Luego viene un fairway amplio. Algunos lanzarán de 2 al green.","Green protegido por búnkers a la derecha y a la izquierda."],
+ ojo:"Si libras el agua de la salida, el hoyo se abre."},
+{n:16,p:3,y:179,v:2,t:"Par 3 corto y duro",tl:1,tr:1,gb:"LR",r:[[0,0],[0,1]],
+ plan:["Es un par 3 duro, aunque corto desde amarillas.","Árboles a la derecha y a la izquierda.","Green amplio protegido por búnker a la derecha y a la izquierda."],
+ ojo:"Ventaja 2: el segundo hoyo más difícil del campo."},
+{n:17,p:4,y:308,v:14,t:"Agua a la derecha del green",tl:1,tr:1,fb:[["C",.5]],gb:"FR",gw:"R",s:"C",r:[[0,0],[-.5,.6],[-.1,1]],
+ plan:["Árboles a ambos lados y búnkers de calle en el centro.","Green amplio, pero protegido por agua a la derecha.","Búnker rodeando la entrada y la derecha del green."],
+ ojo:"El agua está a la derecha del green: el lado seguro es la izquierda."},
+{n:18,p:4,y:354,v:8,t:"Cierre con agua a la izquierda",tl:1,tr:1,wl:[.05,.95],fb:[["L",.4],["R",.52]],gb:"LR",s:"P",r:[[0,0],[0,.64],[0,1]],
+ plan:["Largo, pero se acorta desde amarillas.","Árboles a ambos lados, agua a la izquierda y búnkers de calle.","Green amplio protegido por búnker a la derecha y a la izquierda."],
+ ojo:"Último hoyo: mantén la bola lejos del agua de la izquierda."}
+];
+var ORD=[10,11,12,13,14,15,16,17,18,1,2,3,4,5,6,7,8,9],CUR=10;
+var PWR=[0,1,2,3,4,5,6,7,8],CTL=[2,1,3,4,0,5,6,7,8],T3A=[6,5,7,4,8,3,2,1,0,9,10],T3B=[4,3,5,2,6,1,7,8,0,9,10],LAY=[2,3,4,5,1,6,7],PW2=[2,1,3,4,5,6,7],APP=[8,7,6,5,9,4,3,10,2,1,0];
+function hasW(h){return!!(h.wl||h.wr||(h.wx&&h.wx.length)||h.gw)}
+function hasO(h){return!!h.ob}
+function hasG(h){return!!h.gb}
+function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+function myBag(){if(sel.length==4)return sel.slice();
+if(nm&&DATA[nm]){var r=[];DATA[nm].palos.forEach(function(x){CL.forEach(function(c,k){if(c[0]==x)r.push(k)})});if(r.length==4)return r}return null}
+function pick(pref,bg){for(var i=0;i<pref.length;i++)if(bg.indexOf(pref[i])>-1)return[pref[i],i];
+var o=bg.filter(function(x){return x!=11});return o.length?[o[0],9]:[11,9]}
+function caddie(h,bg){var o=[],t;
+if(h.p==3){t=pick(h.y<=150?T3A:T3B,bg);o.push(["Tiro al green",t[0]]);return{o:o,r:t[1]}}
+t=pick(h.s=="C"?CTL:PWR,bg);o.push(["Salida",t[0]]);
+if(h.p==5){var m=pick(h.s=="C"?LAY:PW2,bg);o.push([h.s=="C"?"Lay-up":"Segundo golpe",m[0]])}
+o.push(["Al green",pick(APP,bg)[0]]);return{o:o,r:t[1]}}
+function stars(r){return r==0?"★★★":r<=2?"★★☆":"★☆☆"}
+/* ---- dibujo del hoyo ---- */
+function rnd(seed){var z=seed*9301+49297;return function(){z=(z*9301+49297)%233280;return z/233280}}
+function hwf(f,p){return(p==3?.62:1)*(28+34*Math.sin(Math.PI*Math.min(1,f*1.05)))}
+function XX(f,x,p){return 160+x*hwf(f,p)}
+function YY(f){return 428-f*360}
+function R1(v){return Math.round(v*10)/10}
+function inW(h,side,f){var w=side<0?h.wl:h.wr;return!!(w&&f>=w[0]-.03&&f<=w[1]+.03)}
+function svgHole(h){
+var p=h.p,r=rnd(h.n+3),o=[],i,f,gy=YY(1);
+o.push('<svg class="hsvg" viewBox="0 0 320 460" role="img" aria-label="Esquema del hoyo '+h.n+'" xmlns="http://www.w3.org/2000/svg">');
+o.push('<defs><linearGradient id="gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a5a38"/><stop offset="1" stop-color="#256f45"/></linearGradient>'
++'<pattern id="mow" width="40" height="24" patternUnits="userSpaceOnUse"><rect width="40" height="12" fill="#5cbd78"/><rect y="12" width="40" height="12" fill="#52b06f"/></pattern>'
++'<linearGradient id="gW" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fd0f5"/><stop offset="1" stop-color="#1f7fbf"/></linearGradient>'
++'<radialGradient id="gT" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#3f9a55"/><stop offset="1" stop-color="#14502e"/></radialGradient>'
++'<radialGradient id="gG" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#8fe6ae"/><stop offset="1" stop-color="#5fc985"/></radialGradient>'
++'<filter id="wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="'+(h.n+2)+'"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter></defs>');
+o.push('<rect width="320" height="460" fill="url(#gR)"/>');
+o.push('<text x="14" y="66" font-size="64" font-weight="900" fill="#fff" opacity=".1">'+h.n+'</text>');
+/* calle */
+var L=[],Rr=[];for(i=0;i<=20;i++){f=i/20;L.push(R1(XX(f,-1,p))+","+R1(YY(f)));Rr.push(R1(XX(f,1,p))+","+R1(YY(f)))}
+o.push('<path d="M'+L.join("L")+"L"+Rr.reverse().join("L")+'Z" fill="url(#mow)" stroke="#3f9a5a" stroke-width="2" stroke-linejoin="round"/>');
+/* agua */
+function side(sd,a,b){var pts=[],out=[],k,n=8;for(k=0;k<=n;k++){f=a+(b-a)*k/n;pts.push(R1(160+sd*(hwf(f,p)+4))+","+R1(YY(f)))}
+for(k=n;k>=0;k--){f=a+(b-a)*k/n;out.push(R1(Math.max(6,Math.min(314,160+sd*(hwf(f,p)+54+(k%2?10:-4)))))+","+R1(YY(f)))}
+o.push('<path class="wv" d="M'+pts.join("L")+"L"+out.join("L")+'Z" fill="url(#gW)" stroke="#bfeaff" stroke-width="1.5" filter="url(#wob)"/>')}
+if(h.wl)side(-1,h.wl[0],h.wl[1]);if(h.wr)side(1,h.wr[0],h.wr[1]);
+(h.wx||[]).forEach(function(w){var hm=hwf((w[0]+w[1])/2,p)+66,x0=Math.max(6,160-hm),x1=Math.min(314,160+hm);
+if(w[2]=="L")x1=160+hm*.12;if(w[2]=="R")x0=160-hm*.12;
+o.push('<rect class="wv" x="'+R1(x0)+'" y="'+R1(YY(w[1]))+'" width="'+R1(x1-x0)+'" height="'+R1(YY(w[0])-YY(w[1]))+'" rx="20" fill="url(#gW)" stroke="#bfeaff" stroke-width="1.5" filter="url(#wob)"/>')});
+if(h.gw=="R")o.push('<ellipse class="wv" cx="236" cy="'+(gy+6)+'" rx="30" ry="40" fill="url(#gW)" stroke="#bfeaff" stroke-width="1.5" filter="url(#wob)"/>');
+if(h.gw=="L")o.push('<ellipse class="wv" cx="84" cy="'+(gy+6)+'" rx="30" ry="40" fill="url(#gW)" stroke="#bfeaff" stroke-width="1.5" filter="url(#wob)"/>');
+if(h.gw=="B")o.push('<ellipse class="wv" cx="160" cy="'+(gy-48)+'" rx="86" ry="16" fill="url(#gW)" stroke="#bfeaff" stroke-width="1.5" filter="url(#wob)"/>');
+/* out */
+function stakes(x0,y0,x1,y1,n){var k,s="";for(k=0;k<=n;k++){var t=k/n;s+='<rect x="'+R1(x0+(x1-x0)*t-1.5)+'" y="'+R1(y0+(y1-y0)*t-4)+'" width="3" height="8" rx="1" fill="#fff"/>'}return s}
+if(h.ob&&h.ob.indexOf("L")>-1){var sx=[];for(i=0;i<=16;i++){f=i/16;sx.push('<rect x="'+R1(Math.max(5,160-hwf(f,p)-(h.tl?52:36)-(inW(h,-1,f)?30:0)))+'" y="'+R1(YY(f)-4)+'" width="3" height="8" rx="1" fill="#fff"/>')}o.push(sx.join(""));
+o.push('<text x="8" y="'+R1(YY(.5)-14)+'" font-size="11" font-weight="800" fill="#fff" opacity=".9">OB</text>')}
+if(h.ob&&h.ob.indexOf("l")>-1){o.push(stakes(70,YY(.78),70,YY(1.04),5));o.push('<text x="44" y="'+(YY(.9))+'" font-size="11" font-weight="800" fill="#fff">OB</text>')}
+if(h.ob&&h.ob.indexOf("G")>-1){o.push(stakes(100,gy-44,220,gy-44,10));o.push('<text x="228" y="'+(gy-40)+'" font-size="11" font-weight="800" fill="#fff">OB</text>')}
+/* árboles */
+function trees(sd){for(f=.05;f<=.97;f+=.055){for(var c=0;c<2;c++){var base=inW(h,sd,f)?64:14;
+var x=160+sd*(hwf(f,p)+base+c*17+r()*6),y=YY(f)+(r()-.5)*10,rad=8+r()*4;if(x<8||x>312)continue;
+o.push('<circle cx="'+R1(x+2)+'" cy="'+R1(y+3)+'" r="'+R1(rad)+'" fill="#0b2e1b" opacity=".35"/><circle cx="'+R1(x)+'" cy="'+R1(y)+'" r="'+R1(rad)+'" fill="url(#gT)"/>')}}}
+if(h.tl)trees(-1);if(h.tr)trees(1);
+/* búnkers */
+function bk(cx,cy,rx,ry,rot){o.push('<ellipse cx="'+R1(cx)+'" cy="'+R1(cy)+'" rx="'+rx+'" ry="'+ry+'" fill="#f3d9a0" stroke="#d6b36a" stroke-width="1.5"'+(rot?' transform="rotate('+rot+' '+R1(cx)+' '+R1(cy)+')"':'')+'/>')}
+(h.fb||[]).forEach(function(b){var f2=b[1],x=b[0]=="L"?160-hwf(f2,p)+4:b[0]=="R"?160+hwf(f2,p)-4:160;bk(x,YY(f2),17,9,b[0]=="C"?0:(b[0]=="L"?-25:25))});
+/* green */
+o.push('<ellipse cx="160" cy="'+gy+'" rx="54" ry="36" fill="#52b06f"/>');
+(h.gb||"").split("").forEach(function(c){if(c=="L")bk(100,gy+8,14,24,-15);if(c=="R")bk(220,gy+8,14,24,15);if(c=="F")bk(160,gy+38,30,9,0)});
+o.push('<ellipse cx="160" cy="'+gy+'" rx="44" ry="28" fill="url(#gG)" stroke="#d8ffe6" stroke-width="1.5"/>');
+o.push('<line x1="168" y1="'+(gy+4)+'" x2="168" y2="'+(gy-30)+'" stroke="#fff" stroke-width="2"/><polygon points="168,'+(gy-30)+' 188,'+(gy-24)+' 168,'+(gy-18)+'" fill="#e63946"/><circle cx="168" cy="'+(gy+4)+'" r="3" fill="#111"/>');
+if(h.sl)o.push('<g><rect x="190" y="'+(gy+30)+'" width="'+(h.sl.length*6.6+14)+'" height="18" rx="9" fill="#17324d" opacity=".85"/><text x="197" y="'+(gy+43)+'" font-size="10.5" font-weight="700" fill="#fff">'+h.sl+'</text></g>');
+/* tee */
+o.push('<rect x="136" y="420" width="48" height="16" rx="6" fill="#2b2b2b" opacity=".35"/><rect x="138" y="416" width="44" height="14" rx="6" fill="#f2c94c" stroke="#b8922a" stroke-width="1.5"/><circle cx="148" cy="423" r="2.8" fill="#8a6a10"/><circle cx="172" cy="423" r="2.8" fill="#8a6a10"/>');
+o.push('<text x="160" y="448" text-anchor="middle" font-size="11" font-weight="800" fill="#fff" letter-spacing="1.5">SALIDA · AMARILLAS</text>');
+/* línea sugerida */
+var pt=h.r.map(function(q){return[R1(XX(q[1],q[0],p)),R1(YY(q[1]))]});pt[0]=[160,423];pt[pt.length-1]=[R1(160+h.r[h.r.length-1][0]*20),R1(gy+2)];
+var d="M"+pt.map(function(q){return q.join(",")}).join("L");
+o.push('<path d="'+d+'" fill="none" stroke="#0b2e1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".35"/><path class="flow" d="'+d+'" fill="none" stroke="#ffe066" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>');
+pt.forEach(function(q,k){if(k>0&&k<pt.length-1)o.push('<circle cx="'+q[0]+'" cy="'+q[1]+'" r="8" fill="#ffe066" stroke="#8a6a10" stroke-width="1.5"/><text x="'+q[0]+'" y="'+(q[1]+4)+'" text-anchor="middle" font-size="11" font-weight="900" fill="#3a2d00">'+k+'</text>')});
+o.push('<circle r="6" fill="#fff" stroke="#999" stroke-width="1.5"><animateMotion dur="'+(1.6+pt.length*.9)+'s" repeatCount="indefinite" path="'+d+'" calcMode="linear"/></circle>');
+/* yardas */
+o.push('<g><rect x="244" y="396" width="68" height="40" rx="12" fill="#17324d" opacity=".88"/><text x="278" y="414" text-anchor="middle" font-size="15" font-weight="900" fill="#fff">'+h.y+'</text><text x="278" y="428" text-anchor="middle" font-size="10" fill="#cfe3d8">yardas · par '+p+'</text></g>');
+o.push('</svg>');return o.join("")}
+/* ---- tarjeta del hoyo ---- */
+function chipsStrip(){var s=$("strip");s.textContent="";
+ORD.forEach(function(n){var h=HL[n-1],b=E("button","chip p"+h.p+(n==CUR?" on":""));b.type="button";b.setAttribute("aria-label","Hoyo "+n);
+b.appendChild(document.createTextNode(String(n)));b.appendChild(E("small",null,"P"+h.p));
+if(n==10)b.appendChild(E("i",null,"🏁"));else if(h.v<=3)b.appendChild(E("i",null,"🔥"));
+b.onclick=function(){CUR=n;campoRender()};s.appendChild(b)});
+var on=s.querySelector(".on");if(on&&on.scrollIntoView)try{s.scrollLeft=on.offsetLeft-s.clientWidth/2+21}catch(e){}}
+function difTxt(v){return v<=3?"Muy exigente":v<=6?"Exigente":v<=12?"Intermedio":"Amable"}
+/* ===== TALEGA SUGERIDA (promedio de 4 palos) ===== */
+var RB=[2,5,9,11];
+var H_=2,I_=5,W_=9,P_=11;
+var REC=[
+{s:[[H_,"Salida"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido a la calle por la derecha, lejos de los árboles. Hierro 7 al centro del green amplio. Con bandera azul, mejor quedar corto que largo."},
+{s:[[H_,"Salida"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido al fairway sin buscar los búnkers de calle. Aproxima hacia la derecha: el búnker del green está a la izquierda."},
+{s:[[I_,"Al green"],[P_,"Green"]],w:"Hierro 7 al centro del green. Hay búnker a la entrada, a la izquierda y a la derecha, y mucha agua larga por la izquierda: mejor corto o a la derecha que largo.",b:"Si caes en la arena, saca con el Sand wedge."},
+{s:[[H_,"Salida"],[H_,"2.º"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido para vencer el out de la izquierda, apuntando al centro-derecha. Luego otro Híbrido por la calle y Hierro 7 al green."},
+{s:[[H_,"Salida"],[I_,"Cruza el lago"],[P_,"Green"]],w:"Híbrido para quedar antes del lago. Hierro 7 para cruzarlo hacia el green amplio. Cuidado con el búnker de calle a la derecha."},
+{s:[[H_,"Salida"],[H_,"2.º"],[I_,"Al green"],[P_,"Green"]],w:"Ventaja 1: juega con cabeza fría. Híbrido a la calle, segundo por el centro y Hierro 7 al green. Evita el búnker de calle de la derecha y los grandes búnkers del green.",b:"Un bogey aquí es un buen resultado."},
+{s:[[H_,"Antes del agua"],[H_,"Antes de la 2.ª agua"],[W_,"Al green"],[P_,"Green"]],w:"Híbrido antes del primer agua y otro Híbrido para quedar antes del segundo. Sand wedge controlado al green: pasarte es peligrosísimo porque cae en bajada.",b:"Si vuelas el primer agua, ataca con Híbrido al fairway."},
+{s:[[I_,"Al green"],[P_,"Green"]],w:"Hierro 7 al centro-derecha del green. La laguna y el lago grande están por la izquierda, y hay búnker a la entrada."},
+{s:[[H_,"Salida"],[H_,"2.º"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido por el centro-derecha (agua a la izquierda), segundo Híbrido por la calle y Hierro 7 al green amplio.",b:"Si el fairway te deja cerca, entra de 2."},
+{s:[[H_,"Salida"],[I_,"Al green"],[P_,"Green"]],w:"Es tu hoyo de salida: Híbrido seguro al centro, con out a la izquierda y agua a la derecha. Luego Hierro 7 al green amplio."},
+{s:[[H_,"Vuela el agua"],[P_,"Green"]],w:"Híbrido: hay que volar el agua y el green es amplio, así que es mejor pasar que quedar corto. No la enganches a la izquierda: hay otro lago.",b:"Con viento a favor, Hierro 7."},
+{s:[[H_,"Antes del agua"],[H_,"2.º al fairway"],[W_,"Al green"],[P_,"Green"]],w:"Híbrido antes del agua principal, otro Híbrido al fairway (out y árboles a la izquierda, otra agua a la derecha). Sand wedge para el tercero: arriba del green hay out, no te pases."},
+{s:[[H_,"Salida"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido al fairway amplio, entre dos aguas. Hierro 7 al green sin irte a la derecha: la pendiente aleja la bola.",b:"Si te queda corto, Sand wedge."},
+{s:[[H_,"Salida"],[W_,"Al green"],[P_,"Green"]],w:"Híbrido controlado al centro-derecha, porque el agua está a la izquierda. Sand wedge al green: si te pasas hay agua o una loma."},
+{s:[[H_,"Salida"],[H_,"2.º"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido saliendo por la derecha del agua frente al tee. Segundo Híbrido por el fairway amplio y Hierro 7 al green con búnkers a ambos lados.",b:"Si quedas cerca, entra de 2."},
+{s:[[H_,"Al green"],[P_,"Green"]],w:"Par 3 duro: Híbrido al centro del green amplio. Hay árboles y búnkers a ambos lados."},
+{s:[[H_,"Salida"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido a la calle, sin caer en los búnkers del centro. Hierro 7 al green apuntando a la izquierda: el agua y los búnkers están a la derecha."},
+{s:[[H_,"Salida"],[I_,"Al green"],[P_,"Green"]],w:"Híbrido lejos del agua de la izquierda. Hierro 7 al green amplio, con búnkers a ambos lados. Último hoyo: ¡cierra con calma!"}
+];
+function recStr(h){return REC[h.n-1].s.map(function(q){return CL[q[0]][1]+" "+CL[q[0]][0]}).join(" → ")}
+function recHtml(h){var r=REC[h.n-1];
+return'<div class="rg"><h4>⭐ Talega sugerida · Híbrido, Hierro 7, Sand wedge, Putter</h4><div class="rs">'
++r.s.map(function(q,k){return(k?'<span class="ar">→</span>':'')+'<div class="st1"><span style="font-size:18px">'+CL[q[0]][1]+'</span>'+CL[q[0]][0]+'<small>'+q[1]+'</small></div>'}).join("")
++'</div><div style="font-size:14px">'+r.w+'</div>'+(r.b?'<div class="note" style="margin-top:4px">Plan B: '+r.b+'</div>':'')+'</div>'}
+function recUse(){var u={};REC.forEach(function(r){r.s.forEach(function(q){u[q[0]]=(u[q[0]]||0)+1})});return u}
+function recCard(){var u=recUse(),p3=HL.filter(function(h){return h.p==3}).map(function(h){return h.y}),nb=HL.filter(hasG).length;
+return'<div class="rc"><h2>⭐ Talega sugerida de 4 palos</h2><p class="note">Una talega promedio pensada para Serrezuela desde las amarillas. Es una recomendación referencial, ajústala a tu distancia real.</p>'
++'<div class="rb">'+RB.map(function(i){return'<div><span>'+CL[i][1]+'</span><b>'+CL[i][0]+'</b>'+(i==11?"18 hoyos":u[i]+" golpes")+'</div>'}).join("")+'</div>'
++'<ul class="rw"><li><b>Híbrido:</b> es controlable en calles con árboles, agua y out, y alcanza en los pares 4 y 5 cortos.</li>'
++'<li><b>Hierro 7:</b> sirve para los pares 3 más cortos ('+p3.slice(0,2).join(" y ")+' yardas) y para atacar greens.</li>'
++'<li><b>Sand wedge:</b> '+nb+' greens tienen búnker y hay approaches cortos tras el agua.</li>'
++'<li><b>Putter:</b> embocar con otro palo cuesta golpes.</li></ul>'
++'<button class="btn go noprint" id="usr" type="button">Usar esta talega</button><button class="btn cp noprint" id="cpr" type="button">Copiar plan por hoyo para WhatsApp</button></div>'}
+function bindRec(){var a=$("usr"),b=$("cpr");
+if(a)a.onclick=function(){sel=RB.slice();sync();draw();sw(1);window.scrollTo(0,0)};
+if(b)b.onclick=function(){copiar("⛳ Talega sugerida · Serrezuela (amarillas)\n🏌️ "+RB.map(function(i){return CL[i][0]}).join(", ")+"\n"+ORD.map(function(n){var h=HL[n-1];return"Hoyo "+n+" · P"+h.p+" · "+h.y+" yds → "+REC[n-1].s.map(function(q){return CL[q[0]][0]}).join(" / ")}).join("\n"),b,"Copiar plan por hoyo para WhatsApp")}}
+function renderHole(){var h=HL[CUR-1],c=$("hole"),bg=myBag(),html="",idx=ORD.indexOf(CUR);
+var pills=[];pills.push(["Ventaja "+h.v+" · "+difTxt(h.v),h.v<=3]);
+if(hasW(h))pills.push(["💧 Agua",0]);if(hasO(h))pills.push(["🚫 Out",0]);if(h.tl||h.tr)pills.push(["🌳 Árboles",0]);
+if(h.fb||h.gb)pills.push(["🏖️ Búnkers",0]);
+html+='<div class="hh"><div class="hn">'+h.n+'</div><div><h3>'+h.t+'</h3><div class="ms">Par '+h.p+' · '+h.y+' yardas · <span class="yl"></span>Marcas amarillas'+(CUR==10?' · 🏁 Hoyo de salida':'')+' · Orden de juego: '+(idx+1)+' de 18</div></div></div>';
+html+='<div class="pills">'+pills.map(function(q){return'<span class="pill'+(q[1]?' hot':'')+'">'+q[0]+'</span>'}).join("")+'</div>';
+html+=svgHole(h);
+html+='<div class="lg"><span>🟡 Línea sugerida</span><span>💧 Agua</span><span>🌳 Árboles</span><span>🏖️ Búnker</span><span>⚪ Out (OB)</span><span>Esquema referencial, no está a escala</span></div>';
+html+='<div class="pn"><h4>Cómo se juega</h4><ul>'+h.plan.map(function(t){return'<li>'+t+'</li>'}).join("")+'</ul><div class="ojo">⚠️ '+h.ojo+'</div>';
+if(h.fl)html+='<h4>Posición de la bandera</h4><div class="flags"><div><span>🔴</span><b>Roja</b><br>Relativamente fácil: green amplio</div><div><span>⚪</span><b>Blanca</b><br>Igual de amable</div><div><span>🔵</span><b>Azul</b><br>Peligrosa: si te pasas es difícil volver</div></div>';
+html+=recHtml(h);
+if(bg){var cd=caddie(h,bg);html+='<h4>Tu caddie · según tu talega</h4><div class="cad">'+cd.o.map(function(q){return'<div><span>'+CL[q[1]][1]+'</span><b>'+CL[q[1]][0]+'</b>'+q[0]+'</div>'}).join("")+'</div>'
++'<div class="note" style="margin-top:6px">Encaje con este hoyo: <b style="color:#e0a100">'+stars(cd.r)+'</b>. Sugerencia referencial: ajústala a tu distancia real.'+(bg.indexOf(9)>-1&&h.gb?' Si caes en búnker, tienes el Sand wedge.':(h.gb?' Ojo: sin Sand wedge, los búnkers se van a sentir más grandes.':''))+'</div>'}
+else html+='<div class="note" style="margin-top:12px">💡 Elige tu talega de 4 palos en la pestaña <b>Mi talega</b> y aquí verás qué palo usar en cada hoyo.</div>';
+html+='</div>';
+c.innerHTML=html;c.className="hc";void c.offsetWidth;
+$("pv").disabled=idx<=0;$("nx").disabled=idx>=17;$("pv").textContent=idx>0?"◀ Hoyo "+ORD[idx-1]:"◀";$("nx").textContent=idx<17?"Hoyo "+ORD[idx+1]+" ▶":"Fin ▶"}
+function renderRoute(){var o=$("rut"),bg=myBag();o.textContent="";
+o.appendChild(E("h2",null,"Tu ruta de 18 hoyos (salida por el hoyo 10)"));
+var box=E("div","gp");box.appendChild(E("h3",null,bg?"Plan de caddie con tu talega":"Plan con la talega sugerida"));
+var sum=[];ORD.forEach(function(n,k){var h=HL[n-1],r=E("div","rr"+(n==CUR?" on":""));r.appendChild(E("b",null,String(n)));
+var ct=E("div","ct"),ln="Par "+h.p+" · "+h.y+" yds · Ventaja "+h.v;ct.appendChild(E("div",null,h.t));
+if(bg){var cd=caddie(h,bg);ln+=" · "+cd.o.map(function(q){return CL[q[1]][1]+" "+CL[q[1]][0]}).join(" → ");r.appendChild(ct);ct.appendChild(E("span",null,ln));r.appendChild(E("div","stars",stars(cd.r)));sum.push([n,cd.r])}
+else{ct.appendChild(E("span",null,ln+" · ⭐ "+recStr(h)));r.appendChild(ct)}
+r.onclick=function(){CUR=n;campoRender();window.scrollTo(0,0)};box.appendChild(r)});
+o.appendChild(box);
+if(bg){var best=sum.filter(function(q){return q[1]==0}).map(function(q){return q[0]}),hard=sum.filter(function(q){return q[1]>2}).map(function(q){return q[0]});
+o.appendChild(E("div","ins","🌟 Tu talega brilla en los hoyos: "+(best.length?best.join(", "):"ninguno con encaje perfecto")+"."));
+o.appendChild(E("div","ins",hard.length?"😬 Te exigirá más en los hoyos: "+hard.join(", ")+". Planea ahí con calma.":"✅ Tu talega responde bien en todo el campo."));
+var cp=E("button","btn cp noprint","Copiar mi plan para WhatsApp");
+cp.onclick=function(){copiar("⛳ Mi plan en Serrezuela (amarillas) · "+(nm||"Torneo a 4 palos")+"\n🏌️ Talega: "+bg.map(function(i){return CL[i][0]}).join(", ")+"\n"+ORD.map(function(n){var h=HL[n-1];return"Hoyo "+n+" · P"+h.p+" · "+h.y+" yds → "+caddie(h,bg).o.map(function(q){return CL[q[1]][0]}).join(" / ")}).join("\n"),cp,"Copiar mi plan para WhatsApp")};
+o.appendChild(cp)}}
+function renderHead(){var o=$("chd"),y1=0,y2=0,pr=0;HL.forEach(function(h,i){if(i<9)y1+=h.y;else y2+=h.y;pr+=h.p});
+var hard=HL.slice().sort(function(a,b){return a.v-b.v}).slice(0,3).map(function(h){return h.n});
+var p=nm?P.filter(function(x){return x.n==nm})[0]:null;
+o.innerHTML='<div class="cb"><h2>⛳ Serrezuela Country Club</h2><p><span class="yl"></span>Marcas amarillas · Sauco 58'+(p?' · Tu grupo sale a las '+p.t+' por el hoyo 10':' · Todos salen por el hoyo 10')+'</p>'
++'<div class="kp"><div><b>'+fmt(y1+y2)+'</b><span>yardas</span></div><div><b>'+pr+'</b><span>par</span></div><div><b>66.1</b><span>patrón de campo</span></div><div><b>115</b><span>patrón de curva</span></div></div></div>'
++'<div class="rad"><div><b>💧 '+HL.filter(hasW).length+' hoyos</b>con agua en juego</div><div><b>🚫 '+HL.filter(hasO).length+' hoyos</b>con out</div><div><b>🏖️ '+HL.filter(hasG).length+' greens</b>con búnker</div><div><b>🔥 '+hard.join(" · ")+'</b>los más duros (ventaja)</div></div>'+recCard();bindRec()}
+function campoSlides(S,ks){var rcn=ks.filter(function(k){return DATA[k].palos.filter(function(x){return RB.some(function(i){return CL[i][0]==x})}).length>=3}).length;var yd=0;HL.forEach(function(h){yd+=h.y});
+var hd=HL.slice().sort(function(a,b){return a.v-b.v})[0],wl=HL.filter(hasW).map(function(h){return h.n}),gbn=HL.filter(hasG).length,sw=ks.filter(function(k){return DATA[k].palos.indexOf("Sand wedge")>-1}).length;
+S.splice(1,0,{k:"EL CAMPO",e:"⛳",num:yd,t:"yardas desde las marcas amarillas",d:"Serrezuela · Sauco 58 · Par 72 · Salida por el hoyo 10"});
+S.push({k:"EL HOYO MÁS DURO",e:"🔥",num:hd.n,t:"Hoyo "+hd.n+" · Ventaja "+hd.v,d:"Par "+hd.p+" · "+hd.y+" yardas. "+hd.ojo});
+S.push({k:"EL AGUA",e:"💧",num:wl.length,t:"hoyos con agua en juego",d:"Hoyos "+wl.join(", ")});
+S.push({k:"EL BÚNKER",e:"🏖️",num:gbn,t:"greens defendidos por búnker",d:sw?sw+" jugador"+(sw==1?" lleva":"es llevan")+" Sand wedge para salir de la arena":"Nadie llevó Sand wedge: mucha fe en la arena"});
+S.push({k:"LA TALEGA SUGERIDA",e:"⭐",num:rcn,t:"jugadores con 3 o más palos de la talega sugerida",d:"Híbrido · Hierro 7 · Sand wedge · Putter"})}
+function campoRender(){renderHead();chipsStrip();renderHole();renderRoute()}
+$("pv").onclick=function(){var i=ORD.indexOf(CUR);if(i>0){CUR=ORD[i-1];campoRender()}};
+$("nx").onclick=function(){var i=ORD.indexOf(CUR);if(i<17){CUR=ORD[i+1];campoRender()}};
+(function(){var x0=null,hc=$("hole");hc.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
+hc.addEventListener("touchend",function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>60)(dx<0?$("nx"):$("pv")).click()},{passive:true});
+document.addEventListener("keydown",function(e){if($("v3").className==""){if(e.key=="ArrowRight")$("nx").click();if(e.key=="ArrowLeft")$("pv").click()}})})();
+$("tocampo").onclick=function(){sw(3);window.scrollTo(0,0)};
+
+var _dr=draw;draw=function(){_dr();if($("v3").className=="")campoRender()};
 draw();
 </script>
 </body>
